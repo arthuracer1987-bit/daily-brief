@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>每日早报 - 2026年7月2日</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Header -->
+        <header class="site-header">
+            <div class="header-left">
+                <h1 class="site-title">📰 每日早报</h1>
+                <span class="date-badge" id="currentDate">2026年7月2日</span>
+            </div>
+            <div class="header-right">
+                <button class="btn-icon" id="btnFavorites" title="我的收藏">❤️</button>
+                <button class="btn-icon" id="btnUntrusted" title="不可信来源">🚫</button>
+                <button class="btn-icon" id="btnArchive" title="历史回顾">📅</button>
+                <button class="btn-icon" id="btnRefresh" title="刷新">🔄</button>
+            </div>
+        </header>
+
+        <!-- Navigation Tabs -->
+        <nav class="section-tabs">
+            <button class="tab-btn active" data-section="ai">
+                <span class="tab-icon">🔥</span>
+                <span class="tab-text">AI 前沿</span>
+                <span class="tab-count" id="count-ai">0</span>
+            </button>
+            <button class="tab-btn" data-section="china">
+                <span class="tab-icon">🇨🇳</span>
+                <span class="tab-text">中国经济</span>
+                <span class="tab-count" id="count-china">0</span>
+            </button>
+            <button class="tab-btn" data-section="global">
+                <span class="tab-icon">🌍</span>
+                <span class="tab-text">全球亮点</span>
+                <span class="tab-count" id="count-global">0</span>
+            </button>
+        </nav>
+
+        <!-- Main Content -->
+        <main class="main-content" id="mainContent">
+            <!-- AI Section -->
+            <section class="content-section active" id="section-ai">
+                <div class="section-header">
+                    <h2>🔥 AI 前沿</h2>
+                    <p class="section-desc">全球前沿AI领域的重点公司动态与媒体头版</p>
+                </div>
+                <div class="article-list" id="list-ai"></div>
+            </section>
+
+            <!-- China Economy Section -->
+            <section class="content-section" id="section-china">
+                <div class="section-header">
+                    <h2>🇨🇳 中国经济</h2>
+                    <p class="section-desc">楼市、就业、物价、行业政策与科技产业政策</p>
+                </div>
+                <div class="article-list" id="list-china"></div>
+            </section>
+
+            <!-- Global Highlights Section -->
+            <section class="content-section" id="section-global">
+                <div class="section-header">
+                    <h2>🌍 全球亮点</h2>
+                    <p class="section-desc">不分国界，最有意思的创意、产品、人物与思想</p>
+                </div>
+                <div class="article-list" id="list-global"></div>
+            </section>
+        </main>
+
+        <!-- Favorites Modal -->
+        <div class="modal" id="modalFavorites">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h3>❤️ 我的收藏</h3>
+                    <button class="modal-close">&times;</button>
+                </div>
+                <div class="modal-body" id="favoritesList">
+                    <p class="empty-state">暂无收藏文章</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Untrusted Sources Modal -->
+        <div class="modal" id="modalUntrusted">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h3>🚫 不可信来源</h3>
+                    <button class="modal-close">&times;</button>
+                </div>
+                <div class="modal-body" id="untrustedList">
+                    <p class="empty-state">暂无标记的不可信来源</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Archive Modal -->
+        <div class="modal" id="modalArchive">
+            <div class="modal-content modal-large">
+                <div class="modal-header">
+                    <h3>📅 历史回顾</h3>
+                    <button class="modal-close">&times;</button>
+                </div>
+                <div class="modal-body">
+                    <div class="archive-controls">
+                        <select id="archiveYear">
+                            <option value="2026">2026年</option>
+                        </select>
+                        <select id="archiveMonth">
+                            <option value="07">7月</option>
+                        </select>
+                        <button class="btn-primary" id="btnLoadArchive">加载</button>
+                    </div>
+                    <div class="archive-calendar" id="archiveCalendar"></div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Article Detail Modal -->
+        <div class="modal" id="modalDetail">
+            <div class="modal-content modal-large">
+                <div class="modal-header">
+                    <h3 id="detailTitle">文章详情</h3>
+                    <button class="modal-close">&times;</button>
+                </div>
+                <div class="modal-body" id="detailBody"></div>
+            </div>
+        </div>
+
+        <!-- Toast -->
+        <div class="toast" id="toast"></div>
+    </div>
+
+    <script src="js/app.js"></script>
+</body>
+</html>

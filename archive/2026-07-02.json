@@ -1,0 +1,93 @@
+{
+  "date": "2026-07-02",
+  "ai": [
+    {
+      "id": "ai-001",
+      "title": "Google 48小时连失两员大将：AlphaFold之父Jumper加入Anthropic，Transformer作者Shazeer重返OpenAI",
+      "summary": "2024年诺贝尔化学奖得主、AlphaFold联合创始人John Jumper宣布离开Google DeepMind加入Anthropic，此前Transformer论文作者Noam Shazeer已重返OpenAI。Google内部员工普遍认为公司已从全球第一的AI实验室滑落至第三、第四名。Anthropic正在系统性地从Google吸纳顶级研究人才，Polymarket押注Anthropic 2026年底前IPO的概率约74%。",
+      "source": "Reuters / Bloomberg / explainx.ai",
+      "url": "https://explainx.ai/blog/john-jumper-leaves-google-deepmind-anthropic-alphafold-2026",
+      "tags": ["人才流动", "Anthropic", "Google DeepMind", "IPO"],
+      "focus_companies": ["Anthropic", "Google DeepMind", "OpenAI"],
+      "published": "2026-06-19"
+    },
+    {
+      "id": "ai-002",
+      "title": "AI三强格局剧变：Anthropic ARR达$19B超越OpenAI，市场份额首现结构性转移",
+      "summary": "OpenAI市场份额在12个月内下降19个百分点（从87%降至68%），为ChatGPT发布以来首次出现真正的留存压力。Anthropic以14倍营收增长达到$19B ARR，Claude登顶美国App Store。Google DeepMind在16项主要AI基准测试中领先13项，但消费者采用率仍落后于ChatGPT。",
+      "source": "lumichats.com",
+      "url": "https://lumichats.com/blog/openai-vs-anthropic-vs-google-deepmind-2026-who-is-actually-winning-the-ai-race",
+      "tags": ["市场竞争", "营收数据", "基准测试"],
+      "focus_companies": ["OpenAI", "Anthropic", "Google DeepMind"],
+      "published": "2026-04-01"
+    },
+    {
+      "id": "ai-003",
+      "title": "美国出口管制升级：Anthropic Claude模型受限，欧洲AI自主呼声高涨",
+      "summary": "美国政府对Anthropic的Claude模型实施出口管制，迫使Anthropic撤回其最强大的模型。与此同时，Jeff Bezos的Prometheus公司为物理AI融资$12B，OpenAI正式提交IPO申请。NIST为持续AI安全监控提供数学证明。",
+      "source": "concl.io",
+      "url": "https://concl.io/tags/anthropic",
+      "tags": ["政策监管", "出口管制", "AI安全"],
+      "focus_companies": ["Anthropic", "OpenAI"],
+      "published": "2026-06-23"
+    }
+  ],
+  "china_economy": [
+    {
+      "id": "ce-001",
+      "title": "IMF：中国2026年GDP增速预计放缓至4.5%，通缩压力持续",
+      "summary": "IMF最新磋商报告显示，受关税和贸易政策不确定性持续影响，中国2026年GDP增速预计将放缓至4.5%。通缩压力预计将持续，通胀仅将缓慢上升。当局表示将继续实施更加积极的财政政策，为消费提供有针对性的支持，但社会支出增加应取决于经济发展阶段和财政可持续性。",
+      "source": "IMF",
+      "url": "https://www.imf.org/-/media/files/publications/cr/2026/chinese/1chnca2026001.pdf",
+      "subcategory": "宏观经济",
+      "published": "2026-02"
+    },
+    {
+      "id": "ce-002",
+      "title": "2026年房地产市场展望：二八分化加剧，下半年核心城市房价有望止跌",
+      "summary": "泽平宏观团队预测，2026年房地产市场将呈现二八分化：20%的城市因人口流入产业集聚逐步触底企稳，大多数三四线城市进入漫长去库存。中性情景下，全国商品房销售面积同比-6.1%，开发投资同比-10%。一线城市限购等限制性政策预计一年左右外环将全面放开。",
+      "source": "泽平宏观 / 深圳房产网",
+      "url": "http://news.szhome.com/393086.html",
+      "subcategory": "楼市",
+      "published": "2026-03-18"
+    },
+    {
+      "id": "ce-003",
+      "title": "浦银国际：从K型分化走向经济均衡，AI超级周期或抵消出口放缓",
+      "summary": "浦银国际中期展望报告维持2026年全年实际GDP同比增长4.7%的预测。尽管内需复苏乏力、消费和房产销售改善仍存变数，但AI超级周期下的超预期出口表现可能抵消部分下行压力。预计社会消费品零售总额增速从前四个月的1.9%加快至全年的3.5%，下半年内需将温和改善。",
+      "source": "浦银国际",
+      "url": "https://www.spdbi.com/",
+      "subcategory": "宏观政策",
+      "published": "2026-05-28"
+    }
+  ],
+  "global_highlights": [
+    {
+      "id": "gh-001",
+      "title": "创意AI基础设施化：2026年创作者不再试用工具，而是在构建工作流",
+      "summary": "2026年创意AI发生质变——不再是炫技式的一次性功能，而是成为可依赖的基础设施。ACE-Step 1.5实现本地运行完整歌曲生成（无订阅费），Kling Video 3.0支持多镜头连续性和角色一致性，KREA实现实时图像编辑。核心趋势：创作者需要可迭代的工具而非一键生成器，本地/混合执行成为成本控制和数据所有权的关键。",
+      "source": "AI Competence / aicreators.tools",
+      "url": "https://aicompetence.org/creative-ai-in-2026-the-most-interesting-model-releases/",
+      "type": "产品趋势",
+      "published": "2026-02-10"
+    },
+    {
+      "id": "gh-002",
+      "title": "BenQ COMPUTEX 2026：最有趣的产品不是投影仪，而是AI会议室终端",
+      "summary": "BenQ在COMPUTEX 2026上展示的Board CP05系列将4K交互显示屏、摄像头、麦克风、扬声器、AI工具、NFC登录、云访问、白板功能集成到一台共享空间设备中。其SummarAI功能可将会议内容自动转为摘要和行动项。这个案例展示了AI如何真正成为"房间本身"的一部分，而非需要用户单独管理的独立应用。",
+      "source": "LaptopMedia",
+      "url": "https://laptopmedia.com/news/benq-most-interesting-computex-2026-product-wasnt-a-projector/",
+      "type": "产品创新",
+      "published": "2026-06-06"
+    },
+    {
+      "id": "gh-003",
+      "title": "AI Agent基础设施：E2B正在构建整个Agent生态系统的"管道"",
+      "summary": "捷克初创公司E2B专注于AI Agent的核心基础设施——安全、可扩展的执行环境（沙盒）。创始人认为，如果AI Agent要成为现实，它们需要健壮的基础设施，而大多数团队在追求炫酷演示时忽略了这一点。E2B的定位是成为整个AI Agent生态系统的底层管道，这个领域仍然广阔开放。",
+      "source": "Vestbee / Presto Tech Horizons",
+      "url": "https://vestbee.com/insights/articles/most-interesting-startups-to-watch-in-2026",
+      "type": "创业人物",
+      "published": "2026-02-10"
+    }
+  ]
+}
